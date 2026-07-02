@@ -82,8 +82,7 @@ python cv_analysis.py
 - Randles, J. E. B. *Trans. Faraday Soc.* **1948**, 44, 327.
   Ševčík, A. *Collect. Czech. Chem. Commun.* **1948**, 13, 349.
 - Nicholson, R. S. *Anal. Chem.* **1965**, 37, 1351.
-- Lavagnini, I.; Antiochia, R.; Magno, F. *Electroanalysis* **2004**, 16, 505
-  (parametrización de Ψ; se usa el coeficiente correcto 0.0021).
+- Lavagnini, I.; Antiochia, R.; Magno, F. *Electroanalysis* **2004**, 16, 505.
 - Constantes F y R según CODATA 2018.
 
 ## Historial de versiones
@@ -106,6 +105,6 @@ python cv_analysis.py
 
 ## Licencia
 
-Definir según preferencia (MIT es una opción habitual para herramientas
-académicas). Si publicás resultados obtenidos con este programa, citá los
-métodos originales listados arriba.
+Este proyecto se distribuye bajo la licencia MIT.
+Si publicás resultados obtenidos con este programa, citá los métodos
+originales listados arriba.
